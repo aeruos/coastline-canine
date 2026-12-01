@@ -59,7 +59,7 @@ tailwind.config = {
 <style>
   html { scroll-behavior: smooth; }
   body {
-    background-color: #fcfdfb;
+    background-color: #f6f1e9;
     color: #475e6b;
   }
   section[id], article[id] { scroll-margin-top: 28px; }
@@ -112,39 +112,45 @@ tailwind.config = {
 
 <body class="min-h-screen flex flex-col justify-between antialiased font-sans text-lg sm:text-xl selection:bg-coastal-mint selection:text-coastal-heading">
 
-  <!-- TOP SERVICE AREA RIBBON (WARM COASTAL SAND/TAN) -->
-  <div class="bg-coastal-beachTan text-coastal-heading text-sm sm:text-base font-semibold tracking-wide pt-3 pb-1 px-4 text-center leading-relaxed">
-    <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
-    <div class="mt-0.5">
-      <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
-    </div>
-  </div>
+  <!-- FRAMED EDITORIAL HEADER CARD (MATCHING ALL OTHER SECTIONS WITH WARM TAN SIDES & PURE WHITE INSIDE) -->
+  <header class="px-4 sm:px-6 pt-5 pb-6">
+    <div class="max-w-5xl mx-auto bg-white border border-coastal-hairline rounded-2xl overflow-hidden shadow-sm">
+      <div class="h-1.5 bg-coastal-blue/70"></div>
+      <div class="h-1 bg-coastal-peach/65"></div>
 
-  <!-- CLEAN CENTERED EDITORIAL HEADER (WARM COASTAL SAND/TAN + BLENDED LOGO) -->
-  <header class="bg-coastal-beachTan border-b border-coastal-beachTanLine">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-5 flex flex-col items-center justify-center gap-3">
-      <a href="#" class="block">
-        <img 
-          src="logo.png" 
-          alt="Coastline Canine Training" 
-          class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto mix-blend-multiply"
-        />
-      </a>
+      <!-- Top Service Area & Phone Ribbon Inside Card -->
+      <div class="bg-coastal-blueSoft/35 border-b border-coastal-hairline text-coastal-heading text-sm sm:text-base font-semibold tracking-wide py-2.5 px-4 text-center leading-relaxed">
+        <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
+        <div class="mt-0.5">
+          <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
+        </div>
+      </div>
 
-      <nav class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 font-semibold text-base sm:text-lg text-coastal-heading">
-        <a href="#about" class="hover:text-coastal-blue transition-colors">About Me</a>
-        <a href="#programs" class="hover:text-coastal-blue transition-colors">Programs &amp; Pricing</a>
-        <a href="#prep" class="hover:text-coastal-blue transition-colors">Prep Guide</a>
-        <a href="#faq" class="hover:text-coastal-blue transition-colors">FAQ</a>
-        <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-2.5 rounded-full transition-colors">
-          Free Consult
+      <!-- Centered Pure White Logo & Navigation -->
+      <div class="px-4 sm:px-6 pt-5 pb-6 flex flex-col items-center justify-center gap-3.5 bg-white">
+        <a href="#" class="block">
+          <img 
+            src="logo.png" 
+            alt="Coastline Canine Training" 
+            class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto"
+          />
         </a>
-      </nav>
+
+        <nav class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 font-semibold text-base sm:text-lg text-coastal-heading">
+          <a href="#about" class="hover:text-coastal-blue transition-colors">About Me</a>
+          <a href="#programs" class="hover:text-coastal-blue transition-colors">Programs &amp; Pricing</a>
+          <a href="#prep" class="hover:text-coastal-blue transition-colors">Prep Guide</a>
+          <a href="#faq" class="hover:text-coastal-blue transition-colors">FAQ</a>
+          <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-2.5 rounded-full transition-colors">
+            Free Consult
+          </a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <!-- FULL-BLEED HERO SECTION WITH JACK RUNNING ON THE BEACH -->
-  <section class="relative overflow-hidden min-h-[540px] sm:min-h-[620px] flex items-center justify-center px-5 sm:px-8 py-14 sm:py-20 text-center border-b border-coastal-hairline bg-coastal-blue">
+  <section class="relative overflow-hidden min-h-[540px] sm:min-h-[620px] flex items-center justify-center px-5 sm:px-8 py-14 sm:py-20 text-center border-y border-coastal-hairline bg-coastal-blue">
     <img 
       src="jack-running.jpg" 
       alt="Aussie Heeler mix Jack happily running along the Central Coast ocean shoreline" 
