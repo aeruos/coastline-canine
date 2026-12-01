@@ -38,6 +38,8 @@ tailwind.config = {
 
           sand: '#fcfdfb',
           sandWarm: '#f5f9fa',
+          beachTan: '#f6f1e9',
+          beachTanLine: '#e8dfd1',
           heading: '#344e5a',
           headingDeep: '#2c424c',
           body: '#475e6b',
@@ -110,22 +112,22 @@ tailwind.config = {
 
 <body class="min-h-screen flex flex-col justify-between antialiased font-sans text-lg sm:text-xl selection:bg-coastal-mint selection:text-coastal-heading">
 
-  <!-- TOP SERVICE AREA RIBBON (CLEAN WHITE, NO BAR, PHONE ON OWN LINE) -->
-  <div class="bg-white text-coastal-heading text-sm sm:text-base font-semibold tracking-wide pt-3 pb-1 px-4 text-center leading-relaxed">
+  <!-- TOP SERVICE AREA RIBBON (WARM COASTAL SAND/TAN) -->
+  <div class="bg-coastal-beachTan text-coastal-heading text-sm sm:text-base font-semibold tracking-wide pt-3 pb-1 px-4 text-center leading-relaxed">
     <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
     <div class="mt-0.5">
       <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
     </div>
   </div>
 
-  <!-- CLEAN CENTERED EDITORIAL HEADER -->
-  <header class="bg-white border-b border-coastal-hairline">
+  <!-- CLEAN CENTERED EDITORIAL HEADER (WARM COASTAL SAND/TAN + BLENDED LOGO) -->
+  <header class="bg-coastal-beachTan border-b border-coastal-beachTanLine">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-5 flex flex-col items-center justify-center gap-3">
       <a href="#" class="block">
         <img 
           src="logo.png" 
           alt="Coastline Canine Training" 
-          class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto"
+          class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto mix-blend-multiply"
         />
       </a>
 
@@ -146,22 +148,22 @@ tailwind.config = {
     <img 
       src="jack-running.jpg" 
       alt="Aussie Heeler mix Jack happily running along the Central Coast ocean shoreline" 
-      class="absolute inset-0 w-full h-full object-cover object-center sm:object-left"
+      class="absolute inset-0 w-full h-full object-cover object-[22%_center] sm:object-left"
       onerror="this.onerror=null; this.src='https://placehold.co/1600x900/7da9bc/e6f1f6?text=Jack+Running+on+the+Central+Coast+Beach';"
     />
     <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/50 via-coastal-heading/35 to-coastal-heading/55"></div>
 
     <div class="relative z-10 max-w-4xl mx-auto space-y-6 sm:space-y-8">
       <div class="space-y-5 max-w-3xl mx-auto">
-        <p class="text-sm sm:text-base font-bold uppercase tracking-[0.2em] text-coastal-mint drop-shadow">
+        <p class="text-xs sm:text-base font-bold uppercase tracking-[0.2em] text-coastal-mint drop-shadow">
           Central Coast Positive Reinforcement Training
         </p>
 
-        <h1 class="text-4xl sm:text-5xl md:text-6xl font-serif font-extrabold text-white tracking-tight leading-tight drop-shadow">
-          Helping Central Coast Dogs <br class="hidden sm:inline"><span class="text-coastal-peachSoft">Put Their Best Paw Forward</span>
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-serif font-extrabold text-white tracking-tight leading-tight drop-shadow">
+          Helping Central Coast Dogs <br><span class="text-coastal-peachSoft">Put Their Best Paw Forward</span>
         </h1>
 
-        <p class="text-lg sm:text-2xl text-white/95 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
+        <p class="text-base sm:text-2xl text-white/95 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
           Using positive reinforcement and gentle Fear Free guidance, your dog can trade jumping and leash pulling for strong foundations, a closer bond, and confident wiggle butts.
         </p>
       </div>
@@ -271,7 +273,7 @@ tailwind.config = {
           <h2 class="text-2xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
             Core Foundations, Puppy Basics &amp; Cooperative Care
           </h2>
-          <p class="text-lg sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
+          <p class="text-base sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
             No matter which program format you choose below, every dog receives a custom plan and customized training across these essential foundations:
           </p>
         </div>
@@ -353,7 +355,7 @@ tailwind.config = {
         <img 
           src="programs-banner.jpg" 
           alt="Happy dog training outdoors on the Central Coast" 
-          class="absolute inset-0 w-full h-full object-cover object-[30%_center] sm:object-center"
+          class="absolute inset-0 w-full h-full object-cover object-[20%_25%] sm:object-center"
           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80';"
         />
         <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
@@ -365,7 +367,7 @@ tailwind.config = {
           <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
             Training Programs
           </h2>
-          <div class="space-y-3 text-lg sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
+          <div class="space-y-3 text-base sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
             <p>
               All private coaching is <strong class="text-coastal-mint font-bold">$50 per hour</strong>, and your $30 45-minute assessment fee is <strong class="text-coastal-mint font-bold">credited toward any program</strong> when you enroll within 7 days. The 36-hour Day Stay &amp; Train program is offered at a <strong class="text-coastal-mint font-bold">bundled package rate</strong> to reward the extra weekly commitment.
             </p>
@@ -780,7 +782,7 @@ tailwind.config = {
         <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
           What to Pack &amp; Have Ready
         </h2>
-        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
+        <p class="text-base sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           A few simple things to help your dog feel comfortable, relaxed, and ready to learn from minute one.
         </p>
       </div>
@@ -870,7 +872,7 @@ tailwind.config = {
         <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
           Frequently Asked Questions
         </h2>
-        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
+        <p class="text-base sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           Everything you need to know before starting your training journey.
         </p>
       </div>
@@ -968,7 +970,7 @@ tailwind.config = {
         <h2 class="text-2xl sm:text-4xl font-serif font-extrabold text-white tracking-tight leading-tight banner-text-shadow">
           Schedule Your Free 15-Min Phone Consultation
         </h2>
-        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
+        <p class="text-base sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           Fill out this quick form and I'll call you within 24 hours to chat about your dog and set up your assessment, with zero pressure.
         </p>
       </div>
