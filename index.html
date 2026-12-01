@@ -65,16 +65,26 @@ tailwind.config = {
   .photo-editorial-bottom {
     background: linear-gradient(
       to bottom,
-      rgba(74, 104, 117, 0.04) 0%,
-      rgba(74, 104, 117, 0.00) 46%,
-      rgba(74, 104, 117, 0.44) 78%,
-      rgba(74, 104, 117, 0.72) 100%
+      rgba(94, 142, 162, 0.02) 0%,
+      rgba(94, 142, 162, 0.00) 48%,
+      rgba(72, 114, 134, 0.36) 78%,
+      rgba(56, 94, 114, 0.62) 100%
     );
   }
 
-  /* High-contrast readable text over dog photos */
+  /* Soft, airy pastel blue-seafoam wash over banner photos */
+  .coastal-banner-tint {
+    background: linear-gradient(
+      to bottom,
+      rgba(78, 126, 148, 0.44) 0%,
+      rgba(98, 146, 168, 0.38) 50%,
+      rgba(72, 118, 140, 0.48) 100%
+    );
+  }
+
+  /* Gentle, diffused pastel coastal glow instead of harsh dark outlines */
   .banner-text-shadow {
-    text-shadow: 0 2px 12px rgba(28, 43, 50, 0.72), 0 1px 3px rgba(28, 43, 50, 0.85);
+    text-shadow: 0 2px 20px rgba(42, 78, 98, 0.58), 0 1px 6px rgba(48, 86, 108, 0.45);
   }
 
   /* Unified Coastal Teal Paw Bullet */
@@ -131,33 +141,33 @@ tailwind.config = {
     </div>
   </header>
 
-  <!-- FULL-BLEED HERO SECTION WITH JACK RUNNING ON THE BEACH (CENTERED ON MOBILE) -->
-  <section class="relative overflow-hidden min-h-[540px] sm:min-h-[620px] flex items-center justify-center px-5 sm:px-8 py-14 sm:py-20 text-center border-b border-coastal-hairline bg-coastal-blue">
+  <!-- FULL-BLEED HERO SECTION WITH JACK RUNNING ON THE BEACH (SOFT PASTEL WASH) -->
+  <section class="relative overflow-hidden min-h-[540px] sm:min-h-[620px] flex items-center justify-center px-5 sm:px-8 py-14 sm:py-20 text-center border-b border-coastal-hairline bg-coastal-blueSoft">
     <img 
       src="jack-running.jpg" 
       alt="Aussie Heeler mix Jack happily running along the Central Coast ocean shoreline" 
       class="absolute inset-0 w-full h-full object-cover object-center sm:object-left"
       onerror="this.onerror=null; this.src='https://placehold.co/1600x900/7da9bc/e6f1f6?text=Jack+Running+on+the+Central+Coast+Beach';"
     />
-    <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/50 via-coastal-heading/35 to-coastal-heading/55"></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-[#5c92ac]/42 via-[#76a8bf]/30 to-[#568ca6]/45"></div>
 
     <div class="relative z-10 max-w-4xl mx-auto space-y-6 sm:space-y-8">
       <div class="space-y-5 max-w-3xl mx-auto">
-        <p class="text-sm sm:text-base font-bold uppercase tracking-[0.2em] text-coastal-mint drop-shadow">
+        <p class="text-sm sm:text-base font-bold uppercase tracking-[0.2em] text-coastal-mint banner-text-shadow">
           Central Coast Positive Reinforcement Training
         </p>
 
-        <h1 class="text-4xl sm:text-5xl md:text-6xl font-serif font-extrabold text-white tracking-tight leading-tight drop-shadow">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-serif font-extrabold text-white tracking-tight leading-tight banner-text-shadow">
           Helping Central Coast Dogs <br class="hidden sm:inline"><span class="text-coastal-peachSoft">Put Their Best Paw Forward</span>
         </h1>
 
-        <p class="text-lg sm:text-2xl text-white/95 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow">
+        <p class="text-lg sm:text-2xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           Using positive reinforcement and gentle Fear Free guidance, your dog can trade jumping and leash pulling for strong foundations, a closer bond, and confident wiggle butts.
         </p>
       </div>
 
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-        <a href="#contact" class="w-full sm:w-auto bg-coastal-blue hover:bg-coastal-blueHover text-white border border-white/40 font-semibold px-8 py-4 rounded-xl shadow-sm transition-all text-center text-lg sm:text-xl">
+        <a href="#contact" class="w-full sm:w-auto bg-coastal-blue hover:bg-coastal-blueHover text-white border border-white/50 font-semibold px-8 py-4 rounded-xl shadow-sm transition-all text-center text-lg sm:text-xl">
           Book Your Free 15 Min Consultation
         </a>
         <a href="#programs" class="w-full sm:w-auto bg-white/95 hover:bg-coastal-peachSoft text-coastal-heading font-semibold px-8 py-4 rounded-xl shadow-sm transition-all text-center text-lg sm:text-xl">
@@ -243,25 +253,25 @@ tailwind.config = {
   <!-- PROGRAMS & PRICING SECTION -->
   <section id="programs" class="py-10 sm:py-14 px-4 sm:px-6 max-w-7xl mx-auto space-y-10">
 
-    <!-- STEP 1: INCLUDED IN EVERY PROGRAM (SOFTER BANNER + GRID CARD) -->
+    <!-- STEP 1: INCLUDED IN EVERY PROGRAM (PASTEL COASTAL WASH BANNER + GRID CARD) -->
     <div class="space-y-8">
-      <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-5 sm:px-6 py-6 sm:py-8 text-center bg-coastal-blue">
+      <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-5 sm:px-6 py-6 sm:py-8 text-center bg-coastal-blueSoft">
         <img 
           src="included-banner.jpg" 
           alt="Happy dog learning core foundations and cooperative care" 
           class="absolute inset-0 w-full h-full object-cover object-center"
           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/55 via-coastal-heading/45 to-coastal-heading/58 pointer-events-none"></div>
+        <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
 
-        <div class="relative z-10 max-w-3xl mx-auto space-y-2">
+        <div class="relative z-10 max-w-3xl mx-auto space-y-2.5">
           <span class="inline-block bg-coastal-peachSoft text-coastal-heading px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.2em] shadow-sm">
             Included in Every Program
           </span>
           <h2 class="text-2xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
             Core Foundations, Puppy Basics &amp; Cooperative Care
           </h2>
-          <p class="text-base sm:text-lg text-white max-w-2xl mx-auto font-medium leading-relaxed banner-text-shadow">
+          <p class="text-lg sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
             No matter which program format you choose below, every dog receives a custom plan and customized training across these essential foundations:
           </p>
         </div>
@@ -339,14 +349,14 @@ tailwind.config = {
 
     <!-- STEP 2: PROGRAMS & PRICING BANNER + THE 3 PROGRAM CARDS -->
     <div class="space-y-8">
-      <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[190px] sm:min-h-[220px] flex items-center justify-center px-5 sm:px-6 py-7 sm:py-9 text-center bg-coastal-blue">
+      <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[190px] sm:min-h-[220px] flex items-center justify-center px-5 sm:px-6 py-7 sm:py-9 text-center bg-coastal-blueSoft">
         <img 
           src="programs-banner.jpg" 
           alt="Happy dog training outdoors on the Central Coast" 
           class="absolute inset-0 w-full h-full object-cover object-[30%_center] sm:object-center"
           onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1600&q=80';"
         />
-        <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/55 via-coastal-heading/45 to-coastal-heading/58 pointer-events-none"></div>
+        <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
 
         <div class="relative z-10 max-w-3xl mx-auto space-y-3">
           <span class="inline-block bg-coastal-peachSoft text-coastal-heading px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.2em] shadow-sm">
@@ -355,7 +365,7 @@ tailwind.config = {
           <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
             Training Programs
           </h2>
-          <div class="space-y-2.5 text-base sm:text-lg text-white max-w-2xl mx-auto font-medium leading-relaxed banner-text-shadow">
+          <div class="space-y-3 text-lg sm:text-xl text-white max-w-2xl mx-auto font-semibold leading-relaxed banner-text-shadow">
             <p>
               All private coaching is <strong class="text-coastal-mint font-bold">$50 per hour</strong>, and your $30 45-minute assessment fee is <strong class="text-coastal-mint font-bold">credited toward any program</strong> when you enroll within 7 days. The 36-hour Day Stay &amp; Train program is offered at a <strong class="text-coastal-mint font-bold">bundled package rate</strong> to reward the extra weekly commitment.
             </p>
@@ -744,25 +754,25 @@ tailwind.config = {
     </div>
   </section>
 
-  <!-- PREP GUIDE SECTION (SOFTER BANNER) -->
+  <!-- PREP GUIDE SECTION (PASTEL COASTAL WASH BANNER) -->
   <section id="prep" class="py-10 sm:py-14 px-4 sm:px-6 max-w-5xl mx-auto space-y-8">
-    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blue">
+    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blueSoft">
       <img 
         src="prep-dog.jpg" 
         alt="Happy dog ready for training with favorite treats and gear" 
         class="absolute inset-0 w-full h-full object-cover object-center"
         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1400&q=80';"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/55 via-coastal-heading/45 to-coastal-heading/58 pointer-events-none"></div>
+      <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
 
-      <div class="relative z-10 max-w-2xl mx-auto space-y-2">
+      <div class="relative z-10 max-w-2xl mx-auto space-y-2.5">
         <span class="inline-block bg-coastal-peachSoft text-coastal-heading px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.2em] shadow-sm">
           Prep Guide
         </span>
         <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
           What to Pack &amp; Have Ready
         </h2>
-        <p class="text-base sm:text-lg text-white max-w-xl mx-auto font-medium leading-relaxed banner-text-shadow">
+        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           A few simple things to help your dog feel comfortable, relaxed, and ready to learn from minute one.
         </p>
       </div>
@@ -834,25 +844,25 @@ tailwind.config = {
     </div>
   </section>
 
-  <!-- FAQ SECTION (SOFTER BANNER + ALWAYS-OPEN STATIC Q&As) -->
+  <!-- FAQ SECTION (PASTEL COASTAL WASH BANNER + ALWAYS-OPEN STATIC Q&As) -->
   <section id="faq" class="py-10 sm:py-14 px-4 sm:px-6 max-w-4xl mx-auto space-y-8">
-    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blue">
+    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blueSoft">
       <img 
         src="faq-dog.jpg" 
         alt="Curious dog smiling outdoors on the Central Coast" 
         class="absolute inset-0 w-full h-full object-cover object-[65%_center] sm:object-center"
         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1400&q=80';"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/55 via-coastal-heading/45 to-coastal-heading/58 pointer-events-none"></div>
+      <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
 
-      <div class="relative z-10 max-w-2xl mx-auto space-y-2">
+      <div class="relative z-10 max-w-2xl mx-auto space-y-2.5">
         <span class="inline-block bg-coastal-peachSoft text-coastal-heading px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.2em] shadow-sm">
           FAQ
         </span>
         <h2 class="text-3xl sm:text-4xl font-serif font-extrabold text-white tracking-tight banner-text-shadow">
           Frequently Asked Questions
         </h2>
-        <p class="text-base sm:text-lg text-white max-w-xl mx-auto font-medium leading-relaxed banner-text-shadow">
+        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           Everything you need to know before starting your training journey.
         </p>
       </div>
@@ -932,25 +942,25 @@ tailwind.config = {
     </div>
   </section>
 
-  <!-- SCHEDULE CONSULTATION FORM SECTION (SOFTER BANNER) -->
+  <!-- SCHEDULE CONSULTATION FORM SECTION (PASTEL COASTAL WASH BANNER) -->
   <section id="contact" class="py-10 sm:py-14 px-4 sm:px-6 max-w-3xl mx-auto space-y-8">
-    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blue">
+    <div class="relative overflow-hidden rounded-2xl border border-coastal-hairline shadow-sm min-h-[160px] sm:min-h-[190px] flex items-center justify-center px-6 py-6 sm:py-8 text-center bg-coastal-blueSoft">
       <img 
         src="contact-dog.jpg" 
         alt="Happy dog excited to start training on the Central Coast" 
         class="absolute inset-0 w-full h-full object-cover object-center"
         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1400&q=80';"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-coastal-heading/55 via-coastal-heading/45 to-coastal-heading/58 pointer-events-none"></div>
+      <div class="absolute inset-0 coastal-banner-tint pointer-events-none"></div>
 
-      <div class="relative z-10 max-w-2xl mx-auto space-y-2">
+      <div class="relative z-10 max-w-2xl mx-auto space-y-2.5">
         <span class="inline-block bg-coastal-peachSoft text-coastal-heading px-4 py-1 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.2em] shadow-sm">
           Get Started
         </span>
         <h2 class="text-2xl sm:text-4xl font-serif font-extrabold text-white tracking-tight leading-tight banner-text-shadow">
           Schedule Your Free 15-Min Phone Consultation
         </h2>
-        <p class="text-base sm:text-lg text-white max-w-xl mx-auto font-medium leading-relaxed banner-text-shadow">
+        <p class="text-lg sm:text-xl text-white max-w-xl mx-auto font-semibold leading-relaxed banner-text-shadow">
           Fill out this quick form and I'll call you within 24 hours to chat about your dog and set up your assessment, with zero pressure.
         </p>
       </div>
