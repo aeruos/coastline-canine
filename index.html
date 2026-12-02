@@ -112,35 +112,36 @@ tailwind.config = {
 
 <body class="min-h-screen flex flex-col justify-between antialiased font-sans text-lg sm:text-xl selection:bg-coastal-mint selection:text-coastal-heading">
 
-  <!-- OPEN COASTAL SAND HEADER WITH EMPHASIZED SERVICE BAR, PURE WHITE LOGO & FLOATING NAV BAR -->
-  <header class="px-4 sm:px-6 pt-4 pb-6">
-    <div class="max-w-5xl mx-auto flex flex-col items-center gap-4">
+  <!-- WARM COASTAL SAND OUTER SIDES WITH FULL-HEIGHT WHITE CENTER COLUMN -->
+  <header class="px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto bg-white border-x border-coastal-beachTanLine">
 
-      <!-- Emphasized Top Service Area & Phone Pill Bar -->
-      <div class="w-full max-w-3xl bg-white border border-coastal-blueLine rounded-2xl sm:rounded-full px-5 py-2.5 text-center shadow-sm text-sm sm:text-base font-semibold tracking-wide text-coastal-heading leading-relaxed">
-        <span>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</span>
-        <span class="hidden sm:inline mx-2 text-coastal-blue">&bull;</span>
-        <span class="block sm:inline mt-0.5 sm:mt-0">
+      <!-- Top Service Area & Phone Bar -->
+      <div class="bg-coastal-blueSoft/45 border-b border-coastal-hairline text-coastal-heading text-sm sm:text-base font-semibold tracking-wide py-2.5 px-4 text-center leading-relaxed">
+        <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
+        <div class="mt-0.5">
           <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
-        </span>
+        </div>
       </div>
 
-      <!-- Pure White Logo Framed Softly Against the Sand Sides -->
-      <a href="#" class="bg-white rounded-3xl px-7 sm:px-10 py-3.5 shadow-sm border border-coastal-beachTanLine inline-flex items-center justify-center">
-        <img 
-          src="logo.png" 
-          alt="Coastline Canine Training" 
-          class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto"
-        />
-      </a>
+      <!-- Wide Pure White Logo Space -->
+      <div class="px-4 sm:px-6 py-6 flex items-center justify-center bg-white">
+        <a href="#" class="block">
+          <img 
+            src="logo.png" 
+            alt="Coastline Canine Training" 
+            class="h-32 sm:h-40 md:h-44 w-auto object-contain mx-auto"
+          />
+        </a>
+      </div>
 
-      <!-- Emphasized Floating Navigation Bar -->
-      <nav aria-label="Primary Navigation" class="w-full max-w-4xl bg-white border border-coastal-blueLine rounded-2xl sm:rounded-full px-4 sm:px-6 py-2.5 shadow-sm flex flex-wrap items-center justify-center gap-2 sm:gap-5 font-semibold text-base sm:text-lg text-coastal-heading">
-        <a href="#about" class="px-3.5 py-1.5 rounded-full hover:bg-coastal-blueSoft/60 hover:text-coastal-tide transition-colors">About Me</a>
-        <a href="#programs" class="px-3.5 py-1.5 rounded-full hover:bg-coastal-blueSoft/60 hover:text-coastal-tide transition-colors">Programs &amp; Pricing</a>
-        <a href="#prep" class="px-3.5 py-1.5 rounded-full hover:bg-coastal-blueSoft/60 hover:text-coastal-tide transition-colors">Prep Guide</a>
-        <a href="#faq" class="px-3.5 py-1.5 rounded-full hover:bg-coastal-blueSoft/60 hover:text-coastal-tide transition-colors">FAQ</a>
-        <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-1.5 rounded-full transition-colors">
+      <!-- Emphasized Navigation Bar -->
+      <nav aria-label="Primary Navigation" class="bg-coastal-blueSoft/45 border-t border-coastal-hairline px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-center gap-3 sm:gap-7 font-semibold text-base sm:text-lg text-coastal-heading">
+        <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">About Me</a>
+        <a href="#programs" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Programs &amp; Pricing</a>
+        <a href="#prep" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Prep Guide</a>
+        <a href="#faq" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">FAQ</a>
+        <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-2 rounded-full transition-colors">
           Free Consult
         </a>
       </nav>
