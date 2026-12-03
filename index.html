@@ -112,15 +112,27 @@ tailwind.config = {
 
 <body class="min-h-screen flex flex-col justify-between antialiased font-sans text-lg sm:text-xl selection:bg-coastal-mint selection:text-coastal-heading">
 
-  <!-- WARM COASTAL SAND OUTER SIDES WITH FULL-HEIGHT WHITE CENTER COLUMN -->
-  <header class="px-4 sm:px-6">
-    <div class="max-w-5xl mx-auto bg-white border-x border-coastal-beachTanLine">
+  <!-- FULL-WIDTH HEADER WITH EDGE-TO-EDGE BANNERS & NAVIGATION -->
+  <header class="w-full bg-white">
+    <div class="w-full">
 
       <!-- Top Service Area & Phone Bar -->
       <div class="bg-coastal-blueSoft/45 border-b border-coastal-hairline text-coastal-heading text-sm sm:text-base font-semibold tracking-wide py-2.5 px-4 text-center leading-relaxed">
-        <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
-        <div class="mt-0.5">
-          <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
+        <div class="max-w-5xl mx-auto">
+          <div>Serving Nipomo, Arroyo Grande, Santa Maria, SLO &amp; Santa Barbara County</div>
+          <div class="mt-0.5">
+            <a href="tel:+18053576476" class="text-coastal-tide hover:text-coastal-heading underline transition-colors whitespace-nowrap">Call or Text: (805) 357-6476</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Waitlist & In-Home Availability Banner -->
+      <div class="bg-coastal-mint/85 border-b border-coastal-mintLine text-coastal-heading text-sm sm:text-base font-medium py-2.5 px-4 text-center leading-snug">
+        <div class="max-w-5xl mx-auto">
+          Now booking In-Home Private Sessions! Our private outdoor training yard opens soon — 
+          <a href="#contact" class="inline-block bg-coastal-peachSoft hover:bg-white text-coastal-heading font-bold border border-coastal-peachLine px-3 py-0.5 rounded-full ml-1 transition-colors">
+            Join the Priority Waitlist
+          </a>
         </div>
       </div>
 
@@ -136,14 +148,16 @@ tailwind.config = {
       </div>
 
       <!-- Emphasized Navigation Bar -->
-      <nav aria-label="Primary Navigation" class="bg-coastal-blueSoft/45 border-t border-coastal-hairline px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-center gap-3 sm:gap-7 font-semibold text-base sm:text-lg text-coastal-heading">
-        <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">About Me</a>
-        <a href="#programs" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Programs &amp; Pricing</a>
-        <a href="#prep" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Prep Guide</a>
-        <a href="#faq" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">FAQ</a>
-        <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-2 rounded-full transition-colors">
-          Free Consult
-        </a>
+      <nav aria-label="Primary Navigation" class="bg-coastal-blueSoft/45 border-t border-coastal-hairline px-4 sm:px-6 py-3.5">
+        <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-center gap-3 sm:gap-7 font-semibold text-base sm:text-lg text-coastal-heading">
+          <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">About Me</a>
+          <a href="#programs" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Programs &amp; Pricing</a>
+          <a href="#prep" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">Prep Guide</a>
+          <a href="#faq" class="px-3 py-1.5 rounded-lg hover:bg-white/80 hover:text-coastal-tide transition-colors">FAQ</a>
+          <a href="#contact" class="bg-coastal-peachSoft hover:bg-coastal-mint text-coastal-heading border border-coastal-peachLine px-5 py-2 rounded-full transition-colors">
+            Free Consult
+          </a>
+        </div>
       </nav>
 
     </div>
