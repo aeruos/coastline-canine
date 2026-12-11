@@ -88,25 +88,6 @@ tailwind.config = {
   .banner-text-shadow {
     text-shadow: 0 2px 20px rgba(42, 78, 98, 0.58), 0 1px 6px rgba(48, 86, 108, 0.45);
   }
-
-  /* Unified Coastal Teal Paw Bullet */
-  .paw-bullet {
-    display: inline-block;
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-    margin-top: 5px;
-    transform: rotate(-12deg);
-    background-color: #659ba0;
-    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='22' cy='48' rx='9' ry='13.5' transform='rotate(-18 22 48)'/><ellipse cx='38' cy='27' rx='9.5' ry='15' transform='rotate(-6 38 27)'/><ellipse cx='62' cy='27' rx='9.5' ry='15' transform='rotate(6 62 27)'/><ellipse cx='78' cy='48' rx='9' ry='13.5' transform='rotate(18 78 48)'/><path d='M50 47 C38 47 35 61 27 69 C21 75 23 87 34 88 C41 88.5 46 86 50 86 C54 86 59 88.5 66 88 C77 87 79 75 73 69 C65 61 62 47 50 47 Z'/></svg>") no-repeat center / contain;
-    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><ellipse cx='22' cy='48' rx='9' ry='13.5' transform='rotate(-18 22 48)'/><ellipse cx='38' cy='27' rx='9.5' ry='15' transform='rotate(-6 38 27)'/><ellipse cx='62' cy='27' rx='9.5' ry='15' transform='rotate(6 62 27)'/><ellipse cx='78' cy='48' rx='9' ry='13.5' transform='rotate(18 78 48)'/><path d='M50 47 C38 47 35 61 27 69 C21 75 23 87 34 88 C41 88.5 46 86 50 86 C54 86 59 88.5 66 88 C77 87 79 75 73 69 C65 61 62 47 50 47 Z'/></svg>") no-repeat center / contain;
-  }
-
-  .paw-bullet-sm {
-    width: 14px;
-    height: 14px;
-    margin-top: 5px;
-  }
 </style>
 </head>
 
@@ -307,24 +288,24 @@ tailwind.config = {
             <div class="bg-white border border-coastal-hairline rounded-xl p-5 space-y-3.5">
               <div class="font-bold text-coastal-heading text-lg sm:text-xl">Core Foundations Menu</div>
               <ul class="columns-1 sm:columns-2 gap-x-4 space-y-2 text-base sm:text-lg text-coastal-body">
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Look at Me / Watch Me</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Sit / Down / Stand</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Recall</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Touch</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Stay &amp; Wait</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Place</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Leave It &amp; Drop It</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>"Look at That" (LAT)</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Find It</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Release Word</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Back-Up</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Weave</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Paw</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Spin</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Roll-Over</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Crate Training</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Potty Training</span></li>
-                <li class="flex items-start gap-2.5 break-inside-avoid"><span class="paw-bullet paw-bullet-sm" aria-hidden="true"></span><span>Loose-Leash Walking</span></li>
+                <li class="break-inside-avoid">Look at Me / Watch Me</li>
+                <li class="break-inside-avoid">Sit / Down / Stand</li>
+                <li class="break-inside-avoid">Recall</li>
+                <li class="break-inside-avoid">Touch</li>
+                <li class="break-inside-avoid">Stay &amp; Wait</li>
+                <li class="break-inside-avoid">Place</li>
+                <li class="break-inside-avoid">Leave It &amp; Drop It</li>
+                <li class="break-inside-avoid">"Look at That" (LAT)</li>
+                <li class="break-inside-avoid">Find It</li>
+                <li class="break-inside-avoid">Release Word</li>
+                <li class="break-inside-avoid">Back-Up</li>
+                <li class="break-inside-avoid">Weave</li>
+                <li class="break-inside-avoid">Paw</li>
+                <li class="break-inside-avoid">Spin</li>
+                <li class="break-inside-avoid">Roll-Over</li>
+                <li class="break-inside-avoid">Crate Training</li>
+                <li class="break-inside-avoid">Potty Training</li>
+                <li class="break-inside-avoid">Loose-Leash Walking</li>
               </ul>
               <p class="text-sm sm:text-base text-coastal-muted italic pt-2 border-t border-coastal-hairline">
                 ...plus other custom cues and everyday life skills tailored to your dog's specific goals!
@@ -434,24 +415,20 @@ tailwind.config = {
                 </p>
 
                 <!-- Clean Editorial Hairline-Divided List -->
-                <ul class="divide-y divide-coastal-hairline border-t border-coastal-hairline text-base sm:text-lg text-coastal-body leading-relaxed">
-                  <li class="flex items-start gap-3 py-3.5">
-                    <span class="paw-bullet" aria-hidden="true"></span>
-                    <span>We train together each week with <strong class="text-coastal-heading font-semibold">hands-on parent coaching</strong> so you feel confident practicing between visits.</span>
-                  </li>
-                  <li class="flex items-start gap-3 py-3.5">
-                    <span class="paw-bullet" aria-hidden="true"></span>
-                    <span>Sessions are <strong class="text-coastal-heading font-semibold">flexible</strong> and can take place wherever you prefer, in whatever setting will help your dog the most.</span>
-                  </li>
-                  <li class="flex items-start gap-3 py-3.5">
-                    <span class="paw-bullet" aria-hidden="true"></span>
-                    <span>Ideal for building <strong class="text-coastal-heading font-semibold">everyday manners and basic obedience</strong>, whether you're starting from scratch or brushing up.</span>
-                  </li>
-                  <li class="flex items-start gap-3 pt-3.5">
-                    <span class="paw-bullet" aria-hidden="true"></span>
-                    <span>Need <strong class="text-coastal-heading font-semibold">anxiety or behavior help</strong> on a once-a-week budget? Your 1-on-1 sessions can be tailored around those goals too.</span>
-                  </li>
-                </ul>
+                <div class="divide-y divide-coastal-hairline border-t border-coastal-hairline text-base sm:text-lg text-coastal-body leading-relaxed">
+                  <p class="py-3.5">
+                    We train together each week with <strong class="text-coastal-heading font-semibold">hands-on parent coaching</strong> so you feel confident practicing between visits.
+                  </p>
+                  <p class="py-3.5">
+                    Sessions are <strong class="text-coastal-heading font-semibold">flexible</strong> and can take place wherever you prefer, in whatever setting will help your dog the most.
+                  </p>
+                  <p class="py-3.5">
+                    Ideal for building <strong class="text-coastal-heading font-semibold">everyday manners and basic obedience</strong>, whether you're starting from scratch or brushing up.
+                  </p>
+                  <p class="pt-3.5">
+                    Need <strong class="text-coastal-heading font-semibold">anxiety or behavior help</strong> on a once-a-week budget? Your 1-on-1 sessions can be tailored around those goals too.
+                  </p>
+                </div>
 
                 <!-- Soft Seafoam Callout Box -->
                 <div class="bg-coastal-seafoam/45 rounded-xl p-4 border border-coastal-seafoamLine space-y-1.5">
@@ -534,10 +511,9 @@ tailwind.config = {
                   </div>
                 </div>
 
-                <div class="flex items-start gap-3 border-t border-coastal-hairline pt-5 text-base sm:text-lg text-coastal-body leading-relaxed">
-                  <span class="paw-bullet" aria-hidden="true"></span>
-                  <span>We also meet on a <strong class="text-coastal-heading font-semibold">separate third day each week for a 1-hour check-in</strong> at the training space to see how your dog is doing, practice skills together while they're fresh, and help everything stick at home.</span>
-                </div>
+                <p class="border-t border-coastal-hairline pt-5 text-base sm:text-lg text-coastal-body leading-relaxed">
+                  We also meet on a <strong class="text-coastal-heading font-semibold">separate third day each week for a 1-hour check-in</strong> at the training space to see how your dog is doing, practice skills together while they're fresh, and help everything stick at home.
+                </p>
               </div>
             </div>
 
@@ -587,27 +563,17 @@ tailwind.config = {
                   <strong class="text-coastal-heading font-bold">Two 1-hour sessions each week for 6 weeks</strong> at your home or in the private shaded Nipomo training space, tailored to your dog's specific fears and emotional needs.
                 </p>
 
-                <div class="space-y-2.5 border-t border-coastal-hairline pt-5">
-                  <div class="bg-coastal-seafoam/45 rounded-xl p-4 border border-coastal-seafoamLine border-l-2 border-l-coastal-tide">
-                    <div class="font-bold text-coastal-heading text-base sm:text-lg mb-1">Behaviors We Work On</div>
-                    <p class="text-coastal-body text-base sm:text-lg leading-relaxed">
-                      We will work together to reduce <strong class="text-coastal-heading font-semibold">low to moderate dog reactivity</strong>. Behaviors we cover include—but are not limited to—excessive jumping, leash reactivity, barrier frustration, counter surfing, mild resource guarding, inappropriate chewing, and excessive barking.
-                    </p>
-                  </div>
-
-                  <div class="bg-coastal-seafoam/45 rounded-xl p-4 border border-coastal-seafoamLine border-l-2 border-l-coastal-tide">
-                    <div class="font-bold text-coastal-heading text-base sm:text-lg mb-1">Confidence &amp; Calming Support</div>
-                    <p class="text-coastal-body text-base sm:text-lg leading-relaxed">
-                      If your dog is sensitive to sounds, people, or unfamiliar environments, I use gentle <strong class="text-coastal-heading font-semibold">desensitization and counter-conditioning</strong> to help them feel safer and more confident while minimizing fear, anxiety, and stress.
-                    </p>
-                  </div>
-
-                  <div class="bg-coastal-seafoam/45 rounded-xl p-4 border border-coastal-seafoamLine border-l-2 border-l-coastal-tide">
-                    <div class="font-bold text-coastal-heading text-base sm:text-lg mb-1">Home Setup &amp; Quiet Training Space</div>
-                    <p class="text-coastal-body text-base sm:text-lg leading-relaxed">
-                      I will also help you set your dog up for success at home with <strong class="text-coastal-heading font-semibold">calming environment adjustments, decompression routines, and personalized Fear Free recommendations</strong>—all starting in a quiet, private Nipomo space away from group-class chaos.
-                    </p>
-                  </div>
+                <!-- Clean Editorial Hairline-Divided Paragraphs -->
+                <div class="divide-y divide-coastal-hairline border-t border-coastal-hairline text-base sm:text-lg text-coastal-body leading-relaxed">
+                  <p class="py-3.5">
+                    We will work together to reduce <strong class="text-coastal-heading font-semibold">low to moderate dog reactivity</strong>. Behaviors we cover include—but are not limited to—excessive jumping, leash reactivity, barrier frustration, counter surfing, mild resource guarding, inappropriate chewing, and excessive barking.
+                  </p>
+                  <p class="py-3.5">
+                    If your dog is sensitive to sounds, people, or unfamiliar environments, I use gentle <strong class="text-coastal-heading font-semibold">desensitization and counter-conditioning</strong> to help them feel safer and more confident while minimizing fear, anxiety, and stress.
+                  </p>
+                  <p class="pt-3.5">
+                    I will also help you set your dog up for success at home with <strong class="text-coastal-heading font-semibold">calming environment adjustments, decompression routines, and personalized Fear Free recommendations</strong>—all starting in a quiet, private Nipomo space away from group-class chaos.
+                  </p>
                 </div>
               </div>
             </div>
@@ -684,24 +650,20 @@ tailwind.config = {
                 Once your dog has solid foundations, the follow-up <strong class="text-coastal-heading font-semibold">Cue Reliability course</strong> takes their skills into the real world by building up <strong class="text-coastal-heading font-semibold">Duration, Distance, and Distractions</strong>:
               </p>
 
-              <ul class="divide-y divide-coastal-hairline border-t border-coastal-hairline text-base sm:text-lg text-coastal-body leading-relaxed">
-                <li class="flex items-start gap-3 py-3">
-                  <span class="paw-bullet" aria-hidden="true"></span>
-                  <span>Holding a stay or settling on their mat for longer stretches (<strong class="text-coastal-heading font-semibold">Duration</strong>) while you answer the front door, cook dinner, or relax at a dog-friendly patio.</span>
-                </li>
-                <li class="flex items-start gap-3 py-3">
-                  <span class="paw-bullet" aria-hidden="true"></span>
-                  <span>Responding to cues from farther away (<strong class="text-coastal-heading font-semibold">Distance</strong>), whether you're across the room, out in the yard, or practicing on a 20-foot long line.</span>
-                </li>
-                <li class="flex items-start gap-3 py-3">
-                  <span class="paw-bullet" aria-hidden="true"></span>
-                  <span>Keeping their focus on you around real-world <strong class="text-coastal-heading font-semibold">Distractions</strong> like other dogs, joggers, squirrels, and busy parks or stores.</span>
-                </li>
-                <li class="flex items-start gap-3 pt-3">
-                  <span class="paw-bullet" aria-hidden="true"></span>
-                  <span>Slowly <strong class="text-coastal-heading font-semibold">phasing out treats</strong> using positive shaping and intermittent rewards so your dog stays excited to listen even when you aren't holding food.</span>
-                </li>
-              </ul>
+              <div class="divide-y divide-coastal-hairline border-t border-coastal-hairline text-base sm:text-lg text-coastal-body leading-relaxed">
+                <p class="py-3">
+                  Holding a stay or settling on their mat for longer stretches (<strong class="text-coastal-heading font-semibold">Duration</strong>) while you answer the front door, cook dinner, or relax at a dog-friendly patio.
+                </p>
+                <p class="py-3">
+                  Responding to cues from farther away (<strong class="text-coastal-heading font-semibold">Distance</strong>), whether you're across the room, out in the yard, or practicing on a 20-foot long line.
+                </p>
+                <p class="py-3">
+                  Keeping their focus on you around real-world <strong class="text-coastal-heading font-semibold">Distractions</strong> like other dogs, joggers, squirrels, and busy parks or stores.
+                </p>
+                <p class="pt-3">
+                  Slowly <strong class="text-coastal-heading font-semibold">phasing out treats</strong> using positive shaping and intermittent rewards so your dog stays excited to listen even when you aren't holding food.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -762,16 +724,11 @@ tailwind.config = {
     </div>
 
     <!-- ALWAYS AT YOUR DOG'S PACE CALLOUT -->
-    <div class="max-w-5xl mx-auto bg-coastal-mint/75 border border-coastal-mintLine rounded-2xl p-6 sm:p-8 text-left shadow-sm">
-      <div class="flex items-start gap-3.5">
-        <span class="paw-bullet" aria-hidden="true"></span>
-        <div class="space-y-1.5">
-          <h3 class="font-serif font-bold text-coastal-heading text-xl sm:text-2xl">Always at Your Dog’s Pace</h3>
-          <p class="text-base sm:text-lg text-coastal-body leading-relaxed">
-            Every dog learns differently, so we go at your dog’s pace—meaning we may or may not get through every single cue or activity listed above in 4 or 6 weeks, and that is completely okay! The goal is a happy, confident, stress-free dog. I’ll always do my very best to help your pup thrive, and I’m open to your questions throughout the week between sessions.
-          </p>
-        </div>
-      </div>
+    <div class="max-w-5xl mx-auto bg-coastal-mint/75 border border-coastal-mintLine rounded-2xl p-6 sm:p-8 text-left shadow-sm space-y-1.5">
+      <h3 class="font-serif font-bold text-coastal-heading text-xl sm:text-2xl">Always at Your Dog’s Pace</h3>
+      <p class="text-base sm:text-lg text-coastal-body leading-relaxed">
+        Every dog learns differently, so we go at your dog’s pace—meaning we may or may not get through every single cue or activity listed above in 4 or 6 weeks, and that is completely okay! The goal is a happy, confident, stress-free dog. I’ll always do my very best to help your pup thrive, and I’m open to your questions throughout the week between sessions.
+      </p>
     </div>
   </section>
 
